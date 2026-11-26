@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAG Básico</title>
+  <style>
+    body { margin: 0; background: #f4f6fb; color: #19233b; font: 16px/1.6 system-ui, sans-serif; }
+    main { max-width: 900px; margin: auto; padding: 60px 24px; }
+    .tag { color: #5145cd; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.05; margin: 16px 0; }
+    h2 { margin-top: 48px; }
+    .intro { font-size: 1.2rem; color: #526078; max-width: 700px; }
+    ol { padding-left: 24px; }
+    figure { margin: 24px 0; }
+    img { display: block; width: 100%; height: auto; border: 1px solid #dce1ec; border-radius: 10px; }
+    figcaption { color: #526078; font-size: .9rem; margin-top: 8px; }
+    a.botao { display: inline-block; background: #5145cd; color: white; border-radius: 9px; padding: 12px 20px; text-decoration: none; font-weight: 700; }
+    footer { margin-top: 48px; color: #526078; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="tag">Projeto acadêmico · Inteligência artificial</div>
+  <h1>RAG Básico</h1>
+  <p class="intro">Um assistente de perguntas e respostas que consulta documentos antes de gerar uma resposta com inteligência artificial.</p>
+  <h2>Como funciona</h2>
+  <ol>
+    <li>O programa lê documentos em formatos como CSV, PDF, DOCX e TXT.</li>
+    <li>O ChromaDB armazena os documentos e busca os mais relevantes para a pergunta.</li>
+    <li>A pergunta e o contexto recuperado são enviados à API da Groq, que gera a resposta.</li>
+  </ol>
+  <h2>Exemplo de uso</h2>
+  <p>No exemplo, uma base de perguntas e respostas sobre reembolsos e cancelamentos é usada para responder a uma pergunta no terminal.</p>
+  <figure>
+    <img src="https://raw.githubusercontent.com/pedrolcsdev/rag_basico/main/imagens/base-exemplo.png" alt="Tabela com a base de conhecimento de exemplo">
+    <figcaption>Base de conhecimento usada no exemplo.</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/pedrolcsdev/rag_basico/main/imagens/resposta-ia.png" alt="Resposta do assistente no terminal sobre um pedido de reembolso">
+    <figcaption>Resposta gerada pelo assistente após consultar a base.</figcaption>
+  </figure>
+  <h2>Ferramentas</h2>
+  <p>Python, ChromaDB, Groq API, pypdf, python-docx e python-dotenv.</p>
+  <a class="botao" href="https://github.com/pedrolcsdev/rag_basico">Ver projeto no GitHub →</a>
+  <footer>Esta página apresenta uma demonstração do projeto e não executa o chat. O exemplo tem finalidade educacional; respostas geradas devem ser revisadas.</footer>
+</main>
+</body>
+</html>
